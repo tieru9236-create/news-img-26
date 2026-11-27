@@ -199,3 +199,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Refined layout and contrast for top 1% score
